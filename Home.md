@@ -61,7 +61,7 @@ metadata.db需要calibre软件生成数据库。并包含图书文件，自动�
 `vi /etc/nginx/conf.d/default.conf`
 
 写入：
-`
+
 	upstream calibre {
 	    server  127.0.0.1:8083;
 	}
@@ -77,7 +77,7 @@ metadata.db需要calibre软件生成数据库。并包含图书文件，自动�
 	        proxy_set_header  X-Scheme $scheme;
 	    }
 	}
-`
+
 
 执行命令（解决centos 7 nginx 反向代理502 问题）
 
@@ -98,15 +98,15 @@ sudo semodule -i mynginx.pp`
 
 写入：
 
-`		Description=Calibre-web`
+		Description=Calibre-web
 
-		`[Service]`
-		`Type=simple`
-		`User=root`
-		`ExecStart=/usr/bin/python  /root/calibre-web/cps.py`
+		[Service]
+		Type=simple
+		User=root
+		ExecStart=/usr/bin/python  /root/calibre-web/cps.py
 
-		`[Install]`
-		`WantedBy=multi-user.target`
+		[Install]
+		WantedBy=multi-user.target
 
 开启系统服务:
 
