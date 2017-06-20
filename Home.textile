@@ -40,7 +40,20 @@ http://localhost:8083
 登录用户名：admin
 登录密码：admin123
 
-配置nginx服务或根据域名新建
+安装nginx 服务器
+将nginx放到yum repro库中
+rpm -ivh http://nginx.org/packages/centos/7/noarch/RPMS/nginx-release-centos-7-0.el7.ngx.noarch.rpm
+
+查看nginx信息
+yum info nginx
+
+使用yum安装ngnix
+yum install nginx
+
+启动nginx
+nginx -v
+
+配置nginx服务或根据域名新建,nginx配置文件位置在/etc/nginx/
 vi /etc/nginx/conf.d/default.conf
 
 写入：
@@ -104,3 +117,7 @@ passwd root
 
 设置游客默认语言
 修改管理员密码
+
+
+
+
