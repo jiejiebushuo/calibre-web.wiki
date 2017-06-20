@@ -61,28 +61,29 @@ metadata.db需要calibre软件生成数据库。并包含图书文件，自动�
 `vi /etc/nginx/conf.d/default.conf`
 
 写入：
-
-`	upstream calibre {`
-	    `server  127.0.0.1:8083;`
-	`}`
-	`server`
-	`{`
-	    `listen       80;`
-	    `server_name  book.xxxxx.com;`
-	    `location / {`
-	        `proxy_pass http://calibre;`
-	        `proxy_redirect off;`
-	        `proxy_set_header Host $host;`
-	        `proxy_set_header  X-Forwarded-For $proxy_add_x_forwarded_for;`
-	        `proxy_set_header  X-Scheme $scheme;`
-	    `}`
-	`}`
+`
+	upstream calibre {
+	    server  127.0.0.1:8083;
+	}
+	server
+	{
+	    listen       80;
+	    server_name  book.xxxxx.com;
+	    location / {
+	        proxy_pass http://calibre;
+	        proxy_redirect off;
+	        proxy_set_header Host $host;
+	        proxy_set_header  X-Forwarded-For $proxy_add_x_forwarded_for;
+	        proxy_set_header  X-Scheme $scheme;
+	    }
+	}
+`
 
 执行命令（解决centos 7 nginx 反向代理502 问题）
 
-`yum -y install policycoreutils-python`
-`sudo cat /var/log/audit/audit.log | grep nginx | grep denied | audit2allow -M mynginx`
-`sudo semodule -i mynginx.pp`
+`yum -y install policycoreutils-python
+sudo cat /var/log/audit/audit.log | grep nginx | grep denied | audit2allow -M mynginx
+sudo semodule -i mynginx.pp`
 
 搞定，502请滚粗……
 访问配置域名的80端口测试
