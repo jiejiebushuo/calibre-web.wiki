@@ -92,7 +92,7 @@ sudo semodule -i mynginx.pp
 访问配置域名的80端口测试
 
 重启nginx
-/etc/nginx/sbin/nginx -c /alidata/server/nginx/conf/nginx.conf
+nginx -c /etc/nginx/nginx.conf
 
 配置自动后台运行python程序
 vi /etc/systemd/system/cps.service
