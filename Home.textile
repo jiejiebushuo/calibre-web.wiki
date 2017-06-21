@@ -82,13 +82,6 @@ vi /etc/nginx/conf.d/default.conf
 	    }
 	}
 
-执行命令（解决centos 7 nginx 反向代理502 问题）
-
-yum -y install policycoreutils-python
-sudo cat /var/log/audit/audit.log | grep nginx | grep denied | audit2allow -M mynginx
-sudo semodule -i mynginx.pp
-
-搞定，502请滚粗……
 访问配置域名的80端口测试
 
 开启nginx系统服务自启动
@@ -133,6 +126,14 @@ passwd root
 如果配置更改端口导致访问失败需要删除程序目录中的app.db 再次设置配置。
 
 发送到kindle 设置需要配置smtp邮箱并在kindle管理设置发件邮箱为安全邮箱才可以接收成功。
+
+执行命令（解决centos 7 nginx 反向代理502 问题）
+
+yum -y install policycoreutils-python
+sudo cat /var/log/audit/audit.log | grep nginx | grep denied | audit2allow -M mynginx
+sudo semodule -i mynginx.pp
+
+搞定，502请滚粗……
 
 
 
