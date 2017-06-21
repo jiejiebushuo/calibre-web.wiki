@@ -143,5 +143,7 @@ wget http://kindlegen.s3.amazonaws.com/kindlegen_linux_2.6_i386_v2_9.tar.gz
 解压到本目录
 tar xvfz kindlegen_linux_2.6_i386_v2.tar.gz
 
-
+安装:ImageMagick
+yum update
+yum install ImageMagick-devel
 
