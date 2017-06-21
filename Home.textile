@@ -28,6 +28,7 @@ chmod 777 /home/calibrelib/
 metadata.db需要calibre软件生成数据库。并包含图书文件，自动化需要继续研究。
 
 进入：git文件目录
+cd /root/calibre-web/
 安装依赖插件
 pip install -r requirements.txt
 
