@@ -135,11 +135,13 @@ sudo semodule -i mynginx.pp
 
 搞定，502请滚粗……
 
-下载kindle 
+下载kindlegen
+打开程序目录的vendor
 cd /root/calibre-web/vendor
+下载最新版kindlegen
 wget http://kindlegen.s3.amazonaws.com/kindlegen_linux_2.6_i386_v2_9.tar.gz
-
-
+解压到本目录
+tar xvfz kindlegen_linux_2.6_i386_v2.tar.gz
 
 
 
