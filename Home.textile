@@ -97,6 +97,8 @@ sudo systemctl enable nginx
 sudo systemctl start nginx
 重启nginx
 nginx -c /etc/nginx/nginx.conf
+强制重启nginx 测试。
+pkill nginx && service nginx restart
 
 
 配置自动后台运行python程序
@@ -122,9 +124,6 @@ systemctl start cps.service
 systemctl restart cps.service
 查看系统服务状态：
 systemctl status cps.service
-
-强制重启nginx 测试。
-pkill nginx && service nginx restart
 
 修改ssh密码：
 passwd root
