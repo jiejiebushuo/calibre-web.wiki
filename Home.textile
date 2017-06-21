@@ -91,8 +91,13 @@ sudo semodule -i mynginx.pp
 搞定，502请滚粗……
 访问配置域名的80端口测试
 
+开启nginx系统服务自启动
+sudo systemctl enable nginx
+启动nginx
+sudo systemctl start nginx
 重启nginx
 nginx -c /etc/nginx/nginx.conf
+
 
 配置自动后台运行python程序
 vi /etc/systemd/system/cps.service
