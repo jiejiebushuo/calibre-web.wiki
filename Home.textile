@@ -147,3 +147,14 @@ tar xvfz kindlegen_linux_2.6_i386_v2.tar.gz
 yum update
 yum install ImageMagick-devel
 
+修改服务器DNS服务器：
+
+查看DNS服务器是否设置：
+cat /etc/resolv.conf
+
+编辑增加DNS服务器：
+vi /etc/resolv.conf
+
+增加内容：
+nameserver 8.8.8.8
+nameserver 8.8.4.4
