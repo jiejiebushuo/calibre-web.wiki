@@ -152,12 +152,18 @@ yum install ImageMagick-devel
 查看DNS服务器是否设置：
 cat /etc/resolv.conf
 
-编辑增加DNS服务器：
+编辑增加DNS服务器：（还要设置方法2的 PEERDNS="yes"）
 vi /etc/resolv.conf
-
 增加内容：
 nameserver 8.8.8.8
 nameserver 8.8.4.4
+
+方法2:修改网卡设置防止开机自动清理dns：
+在vi /etc/sysconfig/network-scripts/ifcfg-eth0中修改内容：
+PEERDNS="yes"
+DNS1=8.8.8.8
+DNS2=8.8.4.4
+如果不能保存文件则使用 :wq! 来强制保存文件。
 
 如果web网站设置错误，则需要删除app.db文件再重新配置一遍（需要学习直接操作数据库修改回配置错误的数据项即可）
 常备份网站程序和书籍数据库的文件，如果在本地生成的数据库文件有问题，同步到服务器之后容易引起文件报错。 所以还需要在本地修复后再覆盖，备份正常运行的数据库文件可以在出现问题的时候先恢复文件存档。
