@@ -148,7 +148,7 @@ cd /root/calibre-web/vendor
 下载最新版kindlegen
 wget http://kindlegen.s3.amazonaws.com/kindlegen_linux_2.6_i386_v2_9.tar.gz
 解压到本目录
-tar xvfz kindlegen_linux_2.6_i386_v2.tar.gz
+tar xvfz kindlegen_linux_2.6_i386_v2_9.tar.gz
 
 安装:ImageMagick
 yum update
@@ -179,3 +179,6 @@ service network restart
 
 如果web网站设置错误，则需要删除app.db文件再重新配置一遍（需要学习直接操作数据库修改回配置错误的数据项即可）
 常备份网站程序和书籍数据库的文件，如果在本地生成的数据库文件有问题，同步到服务器之后容易引起文件报错。 所以还需要在本地修复后再覆盖，备份正常运行的数据库文件可以在出现问题的时候先恢复文件存档。
+
+网站要运行还需要修改管理员密码，配置游客模式和是否开启注册等权限。最后要配置一个smtp的邮箱（可以使用QQ邮箱）用来将电子书发送到kindle，因为kindle的个人文档接收限制，需要提醒用户将smtp邮件的发信邮箱先加入信任的电子邮件地址。
+
