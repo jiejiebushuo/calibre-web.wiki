@@ -31,6 +31,7 @@ chmod 755 /home/calibrelib/
 
 上传 /home/calibrelib/metadata.db
 metadata.db需要calibre软件生成数据库。并包含图书文件，自动化需要继续研究。
+特别注意：上传metadata.db  文件时一定确认 metadata.db 数据数据库没有正在使用，也就是本机的 calibre 软件没有在打开中，如果数据库正在被程序使用和读取，容易产生错误。
 
 进入：git文件目录
 cd /root/calibre-web/
