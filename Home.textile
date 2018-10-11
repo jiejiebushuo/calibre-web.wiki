@@ -114,6 +114,7 @@ vi /etc/systemd/system/cps.service
 		Type=simple
 		User=root
 		ExecStart=/usr/bin/python  /root/calibre-web/cps.py
+		Restart = always
 
 		[Install]
 		WantedBy=multi-user.target
@@ -121,6 +122,8 @@ vi /etc/systemd/system/cps.service
 开启系统服务:
 sudo systemctl enable cps.service
 
+修改后重新载入：
+systemctl daemon-reload
 启动系统服务：
 systemctl start cps.service
 重启系统服务：
