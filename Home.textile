@@ -41,6 +41,9 @@ pip install --upgrade pip
 安装依赖插件
 pip install -r requirements.txt
 
+如果pip版本低，可以尝试使用pip3 命令模式执行安装依赖插件。
+sudo pip3 install --upgrade setuptools
+
 运行程序
 python cps.py
 或者nohup python cps.py
